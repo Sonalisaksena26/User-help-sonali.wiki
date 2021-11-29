@@ -19,7 +19,8 @@ To sum up numbers you require a minimum to two whole numbers.
 
 ### Example
 
-## Reference Summary
+## Reference
+### Summary
 
 ### <Freestyle Heading>
 
