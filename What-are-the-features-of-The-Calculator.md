@@ -15,4 +15,12 @@ To sum up numbers follow the steps mentioned in the Steps section.
 To sum up numbers you require a minimum to two whole numbers.
 ### Steps
 
+### Result
+
+### Example
+
+## Reference Summary
+
+### <Freestyle Heading>
+
 
