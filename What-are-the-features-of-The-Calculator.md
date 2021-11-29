@@ -7,5 +7,12 @@ You can use the Calculate to:
 * Sum up numbers
 * Divide numbers
 * Multiply numbers...
+## Task
+Here you will find how to sum up numbers.
+### Summary
+To sum up numbers follow the steps mentioned in the Steps section.
+### Prerequisites
+To sum up numbers you require a minimum to two whole numbers.
+### Steps
 
 
